@@ -2,6 +2,9 @@
 
 Every version, newest first. The installers for the newest three are in `installer/`; older installers are removed.
 
+## 1.0.2 (2026-12-16)
+- New **battery icon** in the taskbar: a blue SK30 tile with the % in white and the level as a green, orange or red strip along the bottom, so it can't be mixed up with PD75M Studio's green ring.
+
 ## 1.0.1 (2026-12-15)
 - New **Theme** setting: Match Windows, Light or Black. Black is a true-black dark look; Match Windows uses it when Windows is in dark mode. The window and title bar follow the choice.
 - **Updates** now has its own card in Settings, with Check for updates and the installed version.

@@ -1,11 +1,11 @@
 {
-  "version": "1.0.1",
-  "notes": "New: Black theme (Settings > Theme) and an Updates card in Settings.",
-  "size": 111328440,
-  "sha256": "4297bbc18a9ff39e2c6d899702e93d34e691493048e85a713658417df5aa5ac7",
+  "version": "1.0.2",
+  "notes": "New battery icon in the taskbar: a blue SK30 tile, so it can't be mixed up with PD75M Studio's green ring.",
+  "size": 111318736,
+  "sha256": "b72a019db7af44b7a6e3dabe541ecb80c605bac8ca19f53d6d93d4d7ee63756f",
   "parts": [
-    "installer/1.0.1/SK30-Setup-1.0.1.exe.part0",
-    "installer/1.0.1/SK30-Setup-1.0.1.exe.part1",
-    "installer/1.0.1/SK30-Setup-1.0.1.exe.part2"
+    "installer/1.0.2/SK30-Setup-1.0.2.exe.part0",
+    "installer/1.0.2/SK30-Setup-1.0.2.exe.part1",
+    "installer/1.0.2/SK30-Setup-1.0.2.exe.part2"
   ]
 }
