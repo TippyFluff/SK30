@@ -1,11 +1,11 @@
 {
-  "version": "1.0.0",
-  "notes": "First version: screen picture, lighting, sleep timer and battery over the USB cable.",
-  "size": 111322456,
-  "sha256": "298b9d27222a51319d58238e130aab6c89e1bccafab7287222ca1908d8e9f247",
+  "version": "1.0.1",
+  "notes": "New: Black theme (Settings > Theme) and an Updates card in Settings.",
+  "size": 111328440,
+  "sha256": "4297bbc18a9ff39e2c6d899702e93d34e691493048e85a713658417df5aa5ac7",
   "parts": [
-    "installer/1.0.0/SK30-Setup-1.0.0.exe.part0",
-    "installer/1.0.0/SK30-Setup-1.0.0.exe.part1",
-    "installer/1.0.0/SK30-Setup-1.0.0.exe.part2"
+    "installer/1.0.1/SK30-Setup-1.0.1.exe.part0",
+    "installer/1.0.1/SK30-Setup-1.0.1.exe.part1",
+    "installer/1.0.1/SK30-Setup-1.0.1.exe.part2"
   ]
 }

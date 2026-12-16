@@ -2,6 +2,10 @@
 
 Every version, newest first. The installers for the newest three are in `installer/`; older installers are removed.
 
+## 1.0.1 (2026-12-15)
+- New **Theme** setting: Match Windows, Light or Black. Black is a true-black dark look; Match Windows uses it when Windows is in dark mode. The window and title bar follow the choice.
+- **Updates** now has its own card in Settings, with Check for updates and the installed version.
+
 ## 1.0.0 (2026-12-15)
 - First version, built from PD75M Studio 1.4.2's app shell, with the SK30's own protocol (Womier's web driver, checked on an SK30 with firmware 1.22).
 - **Screen:** set the startup picture or GIF (240 × 135, up to the 139 frames the keyboard reports). Crop, zoom, text on top, animation speed, save as GIF.
