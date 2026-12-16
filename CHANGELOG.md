@@ -2,6 +2,9 @@
 
 Every version, newest first. The installers for the newest three are in `installer/`; older installers are removed.
 
+## 1.0.3 (2026-12-16)
+- New **Battery cycles** card in Settings: charge cycles (100% of charge added = 1 cycle), times charged, full charges and battery used, with the date counting started and a Reset button. It's an estimate the app counts from the levels it reads (the keyboard doesn't report cycles); SK30 sees the battery while the cable is plugged in.
+
 ## 1.0.2 (2026-12-16)
 - New **battery icon** in the taskbar: a blue SK30 tile with the % in white and the level as a green, orange or red strip along the bottom, so it can't be mixed up with PD75M Studio's green ring.
 
