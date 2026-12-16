@@ -1,0 +1,11 @@
+# SK30 changelog
+
+Every version, newest first. The installers for the newest three are in `installer/`; older installers are removed.
+
+## 1.0.0 (2026-12-15)
+- First version, built from PD75M Studio 1.4.2's app shell, with the SK30's own protocol (Womier's web driver, checked on an SK30 with firmware 1.22).
+- **Screen:** set the startup picture or GIF (240 × 135, up to the 139 frames the keyboard reports). Crop, zoom, text on top, animation speed, save as GIF.
+- **Lighting:** 19 effects plus lights off, colour or rainbow, brightness, speed and direction. Changes go to the keyboard as you make them. On connecting, the app takes the keyboard's current lighting instead of overwriting it.
+- **Sleep timer:** never, or 1 to 30 minutes. Read from the keyboard; sent with Send to keyboard, then read back to check.
+- **Battery** level and charging, read over the cable, with a tray icon.
+- USB cable only. Keys, macros, 2.4G and Bluetooth come later. No firmware, reset or clock commands.

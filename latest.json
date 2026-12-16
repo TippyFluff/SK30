@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "notes": "First version: screen picture, lighting, sleep timer and battery over the USB cable.",
+  "size": 111322456,
+  "sha256": "298b9d27222a51319d58238e130aab6c89e1bccafab7287222ca1908d8e9f247",
+  "parts": [
+    "installer/1.0.0/SK30-Setup-1.0.0.exe.part0",
+    "installer/1.0.0/SK30-Setup-1.0.0.exe.part1",
+    "installer/1.0.0/SK30-Setup-1.0.0.exe.part2"
+  ]
+}
