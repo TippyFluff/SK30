@@ -2,6 +2,9 @@
 
 Every version, newest first. The installers for the newest three are in `installer/`; older installers are removed.
 
+## 1.0.7 (2026-12-17)
+- **Taskbar battery icon easier to read:** the % uses a blocky pixel font drawn on whole pixels, about twice as tall (10 px instead of about 6 px at 100% scaling) and sharp at every Windows scaling size (16, 20, 24 and 32 px). The tile is a slightly darker blue for more contrast; the level strip along the bottom stays.
+
 ## 1.0.6 (2026-12-16)
 - **Wireless Connection Setups** now has its own box on the Keys page, under the key details, instead of a link inside the Fn list. The Fn + 1-4 notes scroll to it. It's still in How connecting works too.
 

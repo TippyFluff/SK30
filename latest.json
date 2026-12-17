@@ -1,11 +1,11 @@
 {
-  "version": "1.0.6",
-  "notes": "Wireless Connection Setups now has its own box on the Keys page.",
-  "size": 111357456,
-  "sha256": "010893ca3c21f9bb93d9e84593816536e336bbbe6c5ab1368719b0ba5c9c90d1",
+  "version": "1.0.7",
+  "notes": "Easier to read battery % in the taskbar: bigger, sharp digits.",
+  "size": 111295784,
+  "sha256": "cdf430afdc1d2fc4f627ce7163bdf2bfc6b78830431d44fc96dcfb66691a0c17",
   "parts": [
-    "installer/1.0.6/SK30-Setup-1.0.6.exe.part0",
-    "installer/1.0.6/SK30-Setup-1.0.6.exe.part1",
-    "installer/1.0.6/SK30-Setup-1.0.6.exe.part2"
+    "installer/1.0.7/SK30-Setup-1.0.7.exe.part0",
+    "installer/1.0.7/SK30-Setup-1.0.7.exe.part1",
+    "installer/1.0.7/SK30-Setup-1.0.7.exe.part2"
   ]
 }
