@@ -1,11 +1,11 @@
 {
-  "version": "1.0.3",
-  "notes": "New in Settings: Battery cycles, an estimate of charge cycles, charges and battery use, counted from the levels the app reads.",
-  "size": 111337688,
-  "sha256": "f153fd07468507afc166e1ab9983c2974e089321d74abb1976dde34c1015f5f3",
+  "version": "1.0.4",
+  "notes": "New Keys page: what each key and Fn + key does, from the SK30 manual.",
+  "size": 111308104,
+  "sha256": "a0e6439460c5d21494bd4e0e3f3c0f3caebf93854698d98660f10b7772917f86",
   "parts": [
-    "installer/1.0.3/SK30-Setup-1.0.3.exe.part0",
-    "installer/1.0.3/SK30-Setup-1.0.3.exe.part1",
-    "installer/1.0.3/SK30-Setup-1.0.3.exe.part2"
+    "installer/1.0.4/SK30-Setup-1.0.4.exe.part0",
+    "installer/1.0.4/SK30-Setup-1.0.4.exe.part1",
+    "installer/1.0.4/SK30-Setup-1.0.4.exe.part2"
   ]
 }

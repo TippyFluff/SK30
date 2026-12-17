@@ -2,6 +2,10 @@
 
 Every version, newest first. The installers for the newest three are in `installer/`; older installers are removed.
 
+## 1.0.4 (2026-12-16)
+- New **Keys** page: the SK30 on screen with what each key does on its own and with Fn held, from the SK30 manual: Bluetooth and 2.4G keys, backlight, light bar, screen on/off, factory reset and the knob, plus what the number keys do with Num Lock off. Click a key or a line in the list to see it. It shows the keyboard's built-in jobs only; changing keys comes later.
+- The key between Esc and Backspace is shown as the Calculator key.
+
 ## 1.0.3 (2026-12-16)
 - New **Battery cycles** card in Settings: charge cycles (100% of charge added = 1 cycle), times charged, full charges and battery used, with the date counting started and a Reset button. It's an estimate the app counts from the levels it reads (the keyboard doesn't report cycles); SK30 sees the battery while the cable is plugged in.
 
