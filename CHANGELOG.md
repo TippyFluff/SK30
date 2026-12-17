@@ -2,6 +2,9 @@
 
 Every version, newest first. The installers for the newest three are in `installer/`; older installers are removed.
 
+## 1.0.5 (2026-12-16)
+- New **Wireless Connection Setups** in How connecting works: pairing steps for Bluetooth (Fn + 1/2/3), the 2.4G receiver (Fn + 4) and the USB cable, from the SK30 manual. The Keys page links to it under Connection and from the Fn + 1-4 notes.
+
 ## 1.0.4 (2026-12-16)
 - New **Keys** page: the SK30 on screen with what each key does on its own and with Fn held, from the SK30 manual: Bluetooth and 2.4G keys, backlight, light bar, screen on/off, factory reset and the knob, plus what the number keys do with Num Lock off. Click a key or a line in the list to see it. It shows the keyboard's built-in jobs only; changing keys comes later.
 - The key between Esc and Backspace is shown as the Calculator key.
