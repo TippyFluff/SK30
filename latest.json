@@ -1,11 +1,11 @@
 {
-  "version": "1.0.5",
-  "notes": "Wireless Connection Setups: Bluetooth and 2.4G pairing steps in How connecting works.",
-  "size": 111331040,
-  "sha256": "d53fb8fb16534849c4316b252d177004387ef1e2ab461b72dbe8f2f5cafc8103",
+  "version": "1.0.6",
+  "notes": "Wireless Connection Setups now has its own box on the Keys page.",
+  "size": 111357456,
+  "sha256": "010893ca3c21f9bb93d9e84593816536e336bbbe6c5ab1368719b0ba5c9c90d1",
   "parts": [
-    "installer/1.0.5/SK30-Setup-1.0.5.exe.part0",
-    "installer/1.0.5/SK30-Setup-1.0.5.exe.part1",
-    "installer/1.0.5/SK30-Setup-1.0.5.exe.part2"
+    "installer/1.0.6/SK30-Setup-1.0.6.exe.part0",
+    "installer/1.0.6/SK30-Setup-1.0.6.exe.part1",
+    "installer/1.0.6/SK30-Setup-1.0.6.exe.part2"
   ]
 }

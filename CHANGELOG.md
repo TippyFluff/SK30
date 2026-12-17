@@ -2,6 +2,9 @@
 
 Every version, newest first. The installers for the newest three are in `installer/`; older installers are removed.
 
+## 1.0.6 (2026-12-16)
+- **Wireless Connection Setups** now has its own box on the Keys page, under the key details, instead of a link inside the Fn list. The Fn + 1-4 notes scroll to it. It's still in How connecting works too.
+
 ## 1.0.5 (2026-12-16)
 - New **Wireless Connection Setups** in How connecting works: pairing steps for Bluetooth (Fn + 1/2/3), the 2.4G receiver (Fn + 4) and the USB cable, from the SK30 manual. The Keys page links to it under Connection and from the Fn + 1-4 notes.
 
