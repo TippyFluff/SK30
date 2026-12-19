@@ -1,11 +1,11 @@
 {
-  "version": "1.0.7",
-  "notes": "Easier to read battery % in the taskbar: bigger, sharp digits.",
-  "size": 111295784,
-  "sha256": "cdf430afdc1d2fc4f627ce7163bdf2bfc6b78830431d44fc96dcfb66691a0c17",
+  "version": "1.0.8",
+  "notes": "No Send bar at the bottom of every page. Technical details moved to Settings > About. Screen page: no extra keyboard picture.",
+  "size": 111314048,
+  "sha256": "cf31b099df49b9ee6cc6e4e5aafcc9963cd22a359578efd2de69d49f1d2c5d71",
   "parts": [
-    "installer/1.0.7/SK30-Setup-1.0.7.exe.part0",
-    "installer/1.0.7/SK30-Setup-1.0.7.exe.part1",
-    "installer/1.0.7/SK30-Setup-1.0.7.exe.part2"
+    "installer/1.0.8/SK30-Setup-1.0.8.exe.part0",
+    "installer/1.0.8/SK30-Setup-1.0.8.exe.part1",
+    "installer/1.0.8/SK30-Setup-1.0.8.exe.part2"
   ]
 }

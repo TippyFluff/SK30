@@ -2,6 +2,12 @@
 
 Every version, newest first. The installers for the newest three are in `installer/`; older installers are removed.
 
+## 1.0.8 (2026-12-18)
+- **No Send bar at the bottom of every page.** Lighting already changes on the keyboard as you pick it (and a change made while unplugged goes over when the cable connects), so the bar wasn't needed. The two things that still wait for you each keep their own button: **Send to keyboard** on the Screen page for the startup picture, and **Send sleep timer to keyboard** in Settings, which now shows whether the sleep timer is on the keyboard yet.
+- **Technical details** (what the app sent to the keyboard and what it answered) moved to **Settings > About**, with Copy details. It's still in the Send window too.
+- **Screen page:** the extra keyboard picture under the editor is gone; the big screen preview stays.
+- Home page text updated to match.
+
 ## 1.0.7 (2026-12-17)
 - **Taskbar battery icon easier to read:** the % uses a blocky pixel font drawn on whole pixels, about twice as tall (10 px instead of about 6 px at 100% scaling) and sharp at every Windows scaling size (16, 20, 24 and 32 px). The tile is a slightly darker blue for more contrast; the level strip along the bottom stays.
 
