@@ -1,11 +1,11 @@
 {
-  "version": "1.0.8",
-  "notes": "No Send bar at the bottom of every page. Technical details moved to Settings > About. Screen page: no extra keyboard picture.",
-  "size": 111314048,
-  "sha256": "cf31b099df49b9ee6cc6e4e5aafcc9963cd22a359578efd2de69d49f1d2c5d71",
+  "version": "1.0.9",
+  "notes": "Works through the 2.4G receiver too: lighting, the sleep timer and the battery level. The startup picture still needs the cable.",
+  "size": 111293040,
+  "sha256": "3a8f7dac7d117cda7e209da5541b45d72acf6ce9138f95502ded995029ecf7ed",
   "parts": [
-    "installer/1.0.8/SK30-Setup-1.0.8.exe.part0",
-    "installer/1.0.8/SK30-Setup-1.0.8.exe.part1",
-    "installer/1.0.8/SK30-Setup-1.0.8.exe.part2"
+    "installer/1.0.9/SK30-Setup-1.0.9.exe.part0",
+    "installer/1.0.9/SK30-Setup-1.0.9.exe.part1",
+    "installer/1.0.9/SK30-Setup-1.0.9.exe.part2"
   ]
 }

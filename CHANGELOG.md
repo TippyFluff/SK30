@@ -2,6 +2,12 @@
 
 Every version, newest first. The installers for the newest three are in `installer/`; older installers are removed.
 
+## 1.0.9 (2026-12-19)
+- **Works through the 2.4G receiver.** Plug in the receiver with the SK30's switch on 2.4G and the app connects by itself, like on the cable. Over 2.4G you can change the **lighting** (live) and the **sleep timer**, and the battery level shows in the top bar and the taskbar. The **startup picture still needs the cable**: the receiver has no channel for pictures, and the Screen page says so.
+- If the SK30 has gone quiet over 2.4G (it stops answering after a while without typing), a lighting change is kept and goes to it after your next key press. If the receiver is plugged in but the SK30 isn't answering yet, the top bar says to press a key on it.
+- With the cable and the receiver both plugged in, the app uses the cable.
+- Bluetooth still can't change settings (Womier's own driver can't either).
+
 ## 1.0.8 (2026-12-18)
 - **No Send bar at the bottom of every page.** Lighting already changes on the keyboard as you pick it (and a change made while unplugged goes over when the cable connects), so the bar wasn't needed. The two things that still wait for you each keep their own button: **Send to keyboard** on the Screen page for the startup picture, and **Send sleep timer to keyboard** in Settings, which now shows whether the sleep timer is on the keyboard yet.
 - **Technical details** (what the app sent to the keyboard and what it answered) moved to **Settings > About**, with Copy details. It's still in the Send window too.
