@@ -2,6 +2,12 @@
 
 Every version, newest first. The installers for the newest three are in `installer/`; older installers are removed.
 
+## 1.0.10 (2026-12-20)
+- **The app no longer makes the SK30 sleep early over 2.4G.** Its battery checks were making the SK30 fall asleep long before its sleep timer: with a check every minute it slept after about a minute, whatever the timer said. Over the 2.4G receiver the app now reads the battery only when the SK30 connects and right after you change its lighting or sleep timer, never on a timer or when you start typing again. Over the USB cable the battery refresh setting works as before.
+- **The sleep timer goes to the keyboard as soon as you pick it**, like the lighting. There's no Send sleep timer button any more. If the SK30 is asleep over 2.4G, your choice is kept and goes to it after your next key press; if it isn't connected, as soon as it connects.
+- **Sending the sleep timer changes only the sleep timer.** 1.0.9 rewrote the keyboard's whole settings block and set every setting it didn't know to 0; now everything else goes back exactly as the keyboard had it.
+- **Replies are matched to the right part.** When the app had to send part of a command twice, the keyboard's extra answer could be taken as the answer to the next part. Each answer is now matched by its position.
+
 ## 1.0.9 (2026-12-19)
 - **Works through the 2.4G receiver.** Plug in the receiver with the SK30's switch on 2.4G and the app connects by itself, like on the cable. Over 2.4G you can change the **lighting** (live) and the **sleep timer**, and the battery level shows in the top bar and the taskbar. The **startup picture still needs the cable**: the receiver has no channel for pictures, and the Screen page says so.
 - If the SK30 has gone quiet over 2.4G (it stops answering after a while without typing), a lighting change is kept and goes to it after your next key press. If the receiver is plugged in but the SK30 isn't answering yet, the top bar says to press a key on it.

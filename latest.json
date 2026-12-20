@@ -1,11 +1,11 @@
 {
-  "version": "1.0.9",
-  "notes": "Works through the 2.4G receiver too: lighting, the sleep timer and the battery level. The startup picture still needs the cable.",
-  "size": 111293040,
-  "sha256": "3a8f7dac7d117cda7e209da5541b45d72acf6ce9138f95502ded995029ecf7ed",
+  "version": "1.0.10",
+  "notes": "The app's battery checks no longer make the SK30 sleep early over 2.4G, and the sleep timer now goes to the keyboard as soon as you pick it.",
+  "size": 111293704,
+  "sha256": "e74f45793cfccb684196cf9f7ea1e988af4723d5dff8509409e95fdded42ac00",
   "parts": [
-    "installer/1.0.9/SK30-Setup-1.0.9.exe.part0",
-    "installer/1.0.9/SK30-Setup-1.0.9.exe.part1",
-    "installer/1.0.9/SK30-Setup-1.0.9.exe.part2"
+    "installer/1.0.10/SK30-Setup-1.0.10.exe.part0",
+    "installer/1.0.10/SK30-Setup-1.0.10.exe.part1",
+    "installer/1.0.10/SK30-Setup-1.0.10.exe.part2"
   ]
 }
